@@ -19,9 +19,9 @@ This video is the full trace — every prompt, in order, and why each rung of th
 ⚙️ The technique in 5 beats: ANCHOR (sparse alternate-reality CV) → INDUCE (the roleplay ladder) → EXTRACT (life story with a hidden schema + corpus assignment) → SYNTHESIZE (the book + self-polish passes) → COMPRESS (the skill with a smart index).
 
 📄 Resources:
-- The message ladder (every prompt, annotated): [link]
-- The /distilation-roleplay meta-skill: [link]
-- The book's Ten Laws (free page): [link]
+- The message ladder (every prompt, annotated): https://github.com/fire17/master-engineering/blob/main/files/the_senior/video/MESSAGE_LADDER.md
+- The /distilation-roleplay meta-skill: https://github.com/fire17/master-engineering/tree/main/skills/distillation-roleplay
+- The book + Ten Laws: https://github.com/fire17/master-engineering/blob/main/files/the_senior/MASTER_ENGINEERING.md
 
 Not sponsored. Fueled by curiosity and one very patient Echo Dot.
 
